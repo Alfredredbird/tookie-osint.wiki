@@ -1,3 +1,23 @@
-Currently, there isn't many errors but the most common would be "FILE NOT FOUND".
+# Errors
 
-This error generally occurs when you input the wrong file path after using -o option.
+Below is a list of "known" bugs or errors that our team has recently discovered. If a bug is not on this list please make an Issue request :D 
+
+### File Not Found
+![Screen Shot 2023-08-25 at 9 48 01 PM](https://github.com/Alfredredbird/alfred/assets/105014217/9b56ca26-ef14-4bbb-8d42-6a88d9f9ecec)
+
+This error generally occurs when you input the wrong file path after using the -o option.
+In this case, the directory `/alfred/testfolder/alfred/alfred.git` is not a valid path because the input points to a `.git` file.
+
+
+### Update Installation Error
+` -1 = Failed To Fetch Update`
+Error involving updating
+
+` -2 = Failed To Fetch UDFL`
+Couldn't Gather The Requested Update Downloaded File List `(UDFL)` File
+
+` -3 = Failed To Fetch Update Files`
+Couldn't Download The Requested Files From The `(UDFL)` File
+
+
+
