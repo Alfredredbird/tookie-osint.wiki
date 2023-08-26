@@ -44,3 +44,4 @@ Everything is very self explanatory
             |        | Format [Type] [Ip] [Port] 
         -f  |        | Runs A Fast Scan    
         -O  |        | Checks Accounts From A List
+        -S  |        | Downloads A Websites HTML File
