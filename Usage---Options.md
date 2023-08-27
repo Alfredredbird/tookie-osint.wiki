@@ -97,5 +97,23 @@ It also prints the sites that returned an error, the ID's are listed below.
            [N] N ⥴ Header Error
            [CE] CE ⥴ Chunk Error
 
+
+### -N
+The `-N` option points out NSFW sites that it scanned.
+
+### -ec
+This options prints out the returned error codes. It is paired very well with `-a`
+
+### -s
+Starts Alfred.
+
+### -d
+This allows the websites to redirect you before getting the error codes. This type of scan is not `100%` accurate.
+
+### -c 
+This option allows you to use a proxy. It requires a `[Type]` like `http` or `socks4` then it need a `[Ip]` Finally it needs a `[Port]` 
+
+### -f 
+This runs a scan based of off a smaller site list that is located in `/alfred/fsites.json`. The scan is a lot faster then a normal scan
 # More documentation will be available soon. Thanks for your patience.
 
