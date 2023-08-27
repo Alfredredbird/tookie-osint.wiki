@@ -39,9 +39,50 @@ Everything is very self explanatory. If you can't figure it out, there is a full
         -N  | --nsfw | (Points NSFW Sites)    
         -ec |        | (Prints The Returned Status Code)
         -s  |        | (Starts The Program)
-        -d  |        | (Allows Redirects "Might Not Be Accutate")
+        -d  |        | (Allows Redirects "Might Not Be Accurate")
         -c  |        | (Connects To A Proxy Server)
             |        | Format [Type] [Ip] [Port] 
         -f  |        | Runs A Fast Scan    
         -O  |        | Checks Accounts From A List
         -S  |        | Downloads A Websites HTML File
+
+
+
+### -h 
+prints the help menu
+
+you can use `--help` to show the help menu also.
+### -r
+This option prints the contents of the last saved file.
+
+It also prints the contents of the inputted file for the `-o` option.
+
+Alternatively, you can use `--read` to read the last save as well.
+### -p
+This option allows you to manually test a website's up-status or to test if the URL possibly exists.
+
+Alternatively, you can use `--ping` to ping as well.
+
+### -q
+This exits the program. 
+
+Alternatively, you can use `--quit` to exit as well.
+
+
+### -lp
+This option prints out the contents of the proxies Alfred comes with. 
+
+At the moment Alfred only supplies `http`, `socks4`, and `socks5`.
+
+The list of proxies can be found in `/alfred/proxys/`
+
+### -gsl
+The `-gsl` option is used to generate lists of possible working websites.
+
+It requires a `[LENGTH]` of the url, and a `[AMOUNT]` of times it will generate sites.
+
+It requires a `[TYPE]` which can be `.com, .net, .xyz, etc` Alternately, you can use `-a` for the `[OPTIONS]` as it tests multiple url extensions.
+
+
+# More documentation will be available soon. Thanks for your patience.
+
