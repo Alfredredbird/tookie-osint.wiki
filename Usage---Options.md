@@ -83,6 +83,19 @@ It requires a `[LENGTH]` of the url, and a `[AMOUNT]` of times it will generate 
 
 It requires a `[TYPE]` which can be `.com, .net, .xyz, etc` Alternately, you can use `-a` for the `[OPTIONS]` as it tests multiple url extensions.
 
+### -a 
+The `-a` option is really straight forward, it shows all the sites it tested. It prints `[-]` for a possible non-working site and `[+]` for a working site. 
+It also prints the sites that returned an error, the ID's are listed below.
+
+           [S] S ⥴ SSL Error
+           [H] H ⥴ HTTP Error
+           [T] T ⥴ Connection Timeout
+           [R] R ⥴ Retry Error
+           [P] P ⥴ Proxy Error
+           [C] C ⥴ Connection Error
+           [I] I ⥴ Invalid URL
+           [N] N ⥴ Header Error
+           [CE] CE ⥴ Chunk Error
 
 # More documentation will be available soon. Thanks for your patience.
 
