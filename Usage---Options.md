@@ -1,7 +1,7 @@
 ### Options:
 
 After you start the tool and enter a username, you will be able to reach the Usage screen by typing -h.
-Everything is very self explanatory
+Everything is very self explanatory. If you can't figure it out, there is a full description of them below.
 
 
         -h  | --help |
