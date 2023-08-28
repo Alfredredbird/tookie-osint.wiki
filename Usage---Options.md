@@ -1,14 +1,14 @@
 ### Options:
 
-After you start the tool and enter a username, you will be able to reach the Usage screen by typing -h.
-Everything is very self explanatory. If you can't figure it out, there is a full description of them below.
+After you start the tool and enter a username, you will be able to reach the Usage screen by typing `-h`.
+Everything is very self-explanatory. If you can't figure it out, there is a full description of them below.
 
 
         -h  | --help |
         -r  | --read | (Reads Last Search Results) 
         -p  | --ping | (pings website)
         -q  | --quit | (Quits)
-        -lp |        | (Gives A List Of Posible Working Proxys)
+        -lp |        | (Gives A List Of Possible Working Proxys)
             |        | Types:
             |        |
             |        |       http   ⥴ /http.txt
@@ -123,7 +123,7 @@ This option allows you to check for usernames based on a custom site list.
 This option is often confused with the `-s` option. However, they both do separate things. The `-S` option downloads a site's `.html` file from their site.
 
 ### -Tor (beta)
-The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Alfred which allows you to search for sites on the dark web. Read More here:
+The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Alfred which allows you to search for sites on the dark web. Read More here: [Dark Alfred Documentation](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
 
 # More documentation will be available soon. Thanks for your patience.
 
