@@ -8,3 +8,5 @@ Choose an option below to easily skip to or navigate to a page your self.
    [Options](https://github.com/Alfredredbird/alfred/wiki/Usage---Options)
 
    [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors)
+
+   [Dark Alfred](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
