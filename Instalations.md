@@ -32,12 +32,13 @@ In this section of the WiKi, we will cover different installation options.
 
 
 
-#  Termux
+#  Termux/Android
    To install Alfred on Termux, you will have to clone two separate Github Repos.
    The First One you have to clone is found [Here](http://github.com/virtual-designer/termux-sudo-without-root)
    Why do we need it? It's because Termux doesn't have a root we have to sort of mod it to do so.
    The last repo we need is of course Alfred :D
    Alfred's Termux installation guide was provided by `u/EliteGreyIT` Kudos to them.
+   Alternatively, you could install the fork from `u/EliteGreyIT` and run it as well.(Its found [Here](https://github.com/EliteGreyIT67/alfred))
 
 Full instructions for installing Alfred on rootless.
 
@@ -79,7 +80,7 @@ Now Install Alfred
 
 Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
 
-# Iphone/Ish
+# Ish/iPhone
 
   To install Alfred on a `iOS` or `iPadOS`, you need to install `ISH` from the App Store.
   Once done, you must install `git` by typing:
