@@ -9,22 +9,44 @@ In this section of the WiKi, we will cover different installation options.
    The First One you have to clone is found [Here](http://github.com/virtual-designer/termux-sudo-without-root)
    Why we need it? Its because Termux doesn't have a root we have to sort of mod it to do so.
    The last repo we need is of course Alfred :D
+   Alfred's Termux installation guide was provided by `u/EliteGreyIT` Kudos to them.
 
-     apt update && apt upgrade  
-     apt install git 
-     termux-setup-storage
+Full instructions for installing Alfred on rootless.
 
-     git clone http://github.com/virtual-designer/termux-sudo-without-root
-     cd termux-sudo-without-root/  
-     apt install ./sudo.deb
+     $ apt update && apt upgrade 
+     $ apt install git
+     $ termux-setup-storage 
 
-     cd /data/data/com.termux/files/usr/etc 
-     nano sudoers
-     chmod +w sudoers
-     <username>|All|passwd
-     <enter a password>
- 
-     ln -s storage/downloads Downloads
-     git clone https://github.com/alfredredbird/alfred 
-     cd alfred && sudo pip install -r requirements.txt
-     python3 brib.py`
+After That, Run to install sudo-without-root  
+
+     $ git clone http://github.com/virtual-designer/termux-sudo-without-root  
+     $ cd termux-sudo-without-root/  
+     $ apt install ./sudo.deb 
+By default, you won't asked for a password if the user is 'root'  Run  
+
+     $ cd /data/data/com.termux/files/usr/etc
+     $ nano sudoers
+Now, this will throw an error.  `[The file is unwritable!]`  
+So, We need to change the permissions of sudoers file.  
+
+     $ chmod +w sudoers  
+
+Add the following line sudoers file.  
+
+     $ <username>|All|passwd  
+
+Close nano and enter a new password.  
+
+     $ passwd
+
+Enter a new password.   
+
+     $ ln -s storage/downloads Downloads  
+
+Now Install Alfred 
+
+     $ git clone https://github.com/alfredredbird/alfred
+     $ cd alfred && sudo pip install -r requirements.txt
+     $ python3 brib.py   
+
+Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
