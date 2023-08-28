@@ -5,10 +5,10 @@ Everything You Need To Know About Alfred Will Be Here. :D
 # Skip To Point
 Choose an option below to easily skip to or navigate to a page yourself.
 
-   [Instlations](https://github.com/Alfredredbird/alfred/wiki/Instalations)
+  📦 [Instalations](https://github.com/Alfredredbird/alfred/wiki/Instalations)
 
-   [Options](https://github.com/Alfredredbird/alfred/wiki/Usage---Options)
+  📖 [Options](https://github.com/Alfredredbird/alfred/wiki/Usage---Options)
 
-   [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors)
+  ⚠️ [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors)
 
-   [Dark Alfred](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
+  👁‍🗨 [Dark Alfred](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
