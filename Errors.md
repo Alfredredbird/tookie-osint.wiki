@@ -9,7 +9,7 @@ This error generally occurs when you input the wrong file path after using the -
 In this case, the directory `/alfred/testfolder/alfred/alfred.git` is not a valid path because the input points to a `.git` file.
 
 
-### Update Installation Error
+### Update Installation Errors
 ` -1 = Failed To Fetch Update`
 Error involving updating
 
@@ -18,6 +18,12 @@ Couldn't Gather The Requested Update Downloaded File List `(UDFL)` File
 
 ` -3 = Failed To Fetch Update Files`
 Couldn't Download The Requested Files From The `(UDFL)` File
+
+
+### Site Generation Errors
+
+Are all sites coming back Negative? Try to lower the `[LENGTH]` or set the `[TRYS]` to a higher number.
+The bigger the `[LENGTH]` the more possible site combinations there are and not every combination is a website.
 
 
 
