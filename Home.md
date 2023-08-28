@@ -1,9 +1,11 @@
-Welcome to the alfred wiki!
+Welcome to the Alfred wiki!
 
 Everything You Need To Know About Alfred Will Be Here. :D
 
 # Skip To Point
-Choose an option below to easily skip to or navigate to a page your self.
+Choose an option below to easily skip to or navigate to a page yourself.
+
+   [Instlations](https://github.com/Alfredredbird/alfred/wiki/Instalations)
 
    [Options](https://github.com/Alfredredbird/alfred/wiki/Usage---Options)
 
