@@ -100,9 +100,10 @@ It also prints the sites that returned an error, the ID's are listed below.
 
 ### -N
 The `-N` option points out NSFW sites that it scanned.
+You can also use `--nsfw` as well.
 
 ### -ec
-This options prints out the returned error codes. It is paired very well with `-a`
+This option prints out the returned error codes. It is paired very well with `-a`
 
 ### -s
 Starts Alfred.
