@@ -2,12 +2,40 @@
 
 In this section of the WiKi, we will cover different installation options.
 
+#  MacOS/Linux
+   The installation of Alfred on MacOS and Linux should be the same on all versions/Distributions.
+   To install Alfred is fairly simple and as follows:
+
+    git clone https://github.com/alfredredbird/alfred
+    cd alfred && sudo pip install -r requirements.txt
+    python3 brib.py
+
+   If no [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors) appear, you have successfully installed Alfred. Kudos! :D
 
 
-## Termux
+#  Windows
+   To install Alfred on Windows, it's basically the same as it is on MacOS or Linux.
+   If you dont have git installed on your machine you can skip to the installing without `Git` section.
+
+### Installing With Git
+    git clone https://github.com/alfredredbird/alfred
+    cd alfred && sudo pip install -r requirements.txt
+    python3 brib.py
+
+### Installing Without Git
+   If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
+   Once it is installed you may continue the installation with:
+
+    git clone https://github.com/alfredredbird/alfred
+    cd alfred && sudo pip install -r requirements.txt
+    python3 brib.py
+
+
+
+#  Termux
    To install Alfred on Termux, you will have to clone two separate Github Repos.
    The First One you have to clone is found [Here](http://github.com/virtual-designer/termux-sudo-without-root)
-   Why we need it? Its because Termux doesn't have a root we have to sort of mod it to do so.
+   Why do we need it? It's because Termux doesn't have a root we have to sort of mod it to do so.
    The last repo we need is of course Alfred :D
    Alfred's Termux installation guide was provided by `u/EliteGreyIT` Kudos to them.
 
@@ -50,3 +78,4 @@ Now Install Alfred
      $ python3 brib.py   
 
 Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
+
