@@ -21,8 +21,9 @@ Couldn't Download The Requested Files From The `(UDFL)` File
 
 
 ### Site Generation Errors
+![Screen Shot 2023-08-27 at 6 46 51 PM](https://github.com/Alfredredbird/alfred/assets/105014217/c51bebf2-bec7-4de5-a1fc-d57c20465f33)
 
-Are all sites coming back Negative? Try to lower the `[LENGTH]` or set the `[TRYS]` to a higher number.
+Are all sites coming back Negative `[-]`? Try to lower the `[LENGTH]` or set the `[TRYS]` to a higher number.
 The bigger the `[LENGTH]` the more possible site combinations there are and not every combination is a website.
 
 
