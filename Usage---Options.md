@@ -114,6 +114,17 @@ This allows the websites to redirect you before getting the error codes. This ty
 This option allows you to use a proxy. It requires a `[Type]` like `http` or `socks4` then it need a `[Ip]` Finally it needs a `[Port]` 
 
 ### -f 
-This runs a scan based of off a smaller site list that is located in `/alfred/fsites.json`. The scan is a lot faster then a normal scan
+This runs a scan based on a smaller site list that is located in `/alfred/fsites.json`. The scan is a lot faster than a normal scan
+
+### -O
+This option allows you to check for usernames based on a custom site list.
+
+### -S
+This option is often confused with the `-s` option. However, they both do separate things. The `-S` option downloads a site's `.html` file from their site.
+
+### -Tor (beta)
+The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Alfred which allows you to search for sites on the dark web. Read More here:
+
 # More documentation will be available soon. Thanks for your patience.
+
 
