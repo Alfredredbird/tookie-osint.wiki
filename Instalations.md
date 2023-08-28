@@ -79,3 +79,23 @@ Now Install Alfred
 
 Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
 
+# Iphone/Ish
+
+  To install Alfred on a `iOS` or `iPadOS`, you need to install `ISH` from the App Store.
+  Once done, you must install `git` by typing:
+
+    apk add git
+
+  Once it has finished, you have to add `pip` and `python` with
+    
+    apk add pip
+    apk add python
+
+  After they are installed, you can finish the installation by typing the following:
+
+    git clone https://github.com/alfredredbird/alfred
+    cd alfred && sudo pip install -r requirements.txt
+    python3 brib.py
+
+
+
