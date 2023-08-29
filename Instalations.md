@@ -99,4 +99,9 @@ Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
     python3 brib.py
 
 
+# Reinstalling Alfred
+
+This part will be added later.
+
+
 
