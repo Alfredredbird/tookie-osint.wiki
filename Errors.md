@@ -27,4 +27,12 @@ Are all sites coming back Negative `[-]`? Try to lower the `[LENGTH]` or set the
 The bigger the `[LENGTH]` the more possible site combinations there are and not every combination is a website.
 
 
+## Module Errors
+![Screen Shot 2023-08-29 at 8 58 52 AM](https://github.com/Alfredredbird/alfred/assets/105014217/d799a724-4f91-4926-9ad0-45bdf1d1d0fd)
+
+This error occurs when Alfred can't find the modules or the `__init__.py` file is missing or corrupt. We recommend reinstalling Alfred.
+More info about that is found [Here](https://github.com/Alfredredbird/alfred/wiki/Instalations#reinstalling-alfred).
+
+
+
 
