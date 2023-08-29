@@ -34,6 +34,7 @@ Everything is very self-explanatory. If you can't figure it out, there is a full
             |        |      I ⥴ Invalid URL  
             |        |      N ⥴ Header Error 
             |        |      CE ⥴ Chunk Error  
+            |        |      TR ⥴ To Many Redirects
             |        |
             |        +-----------------------------------------
         -N  | --nsfw | (Points NSFW Sites)    
