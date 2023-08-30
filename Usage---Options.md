@@ -46,6 +46,8 @@ Everything is very self-explanatory. If you can't figure it out, there is a full
         -f  |        | Runs A Fast Scan    
         -O  |        | Checks Accounts From A List
         -S  |        | Downloads A Websites HTML File
+        -u  |        | Prints The Requested Username
+        -ls |        | Prints The Files In ./alfred
 
 
 
@@ -127,6 +129,11 @@ This option is often confused with the `-s` option. However, they both do separa
 ### -Tor (beta)
 The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Alfred which allows you to search for sites on the dark web. Read More here: [Dark Alfred Documentation](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
 
+### -u
+prints the inputted username.
+
+### -ls
+prints every file in the `./alfred` folder.
 # More documentation will be available soon. Thanks for your patience.
 
 
