@@ -48,6 +48,8 @@ Everything is very self-explanatory. If you can't figure it out, there is a full
         -S  |        | Downloads A Websites HTML File
         -u  |        | Prints The Requested Username
         -ls |        | Prints The Files In ./alfred
+       -Cat |        | Reads The Inputed File
+   --Config |        | Edits The Config. 
 
 
 
@@ -135,5 +137,11 @@ prints the inputted username.
 ### -ls
 prints every file in the `./alfred` folder.
 # More documentation will be available soon. Thanks for your patience.
+
+### -Cat
+This option reads the content of the requested file.
+
+### --Config
+The config editor.
 
 
