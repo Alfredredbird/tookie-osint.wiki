@@ -136,12 +136,13 @@ prints the inputted username.
 
 ### -ls
 prints every file in the `./alfred` folder.
-# More documentation will be available soon. Thanks for your patience.
 
 ### -Cat
 This option reads the content of the requested file.
 
 ### --Config
 The config editor.
+
+# More documentation will be available soon. Thanks for your patience.
 
 
