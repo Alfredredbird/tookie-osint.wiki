@@ -48,3 +48,9 @@ The Dark Alfred module starts the dark browser and allows Alfred to search on th
 
 ## printFiles()
 This module prints the items in the `/alfred/` folder. Read line `677` there is something funny there lol
+
+## catFile()
+This module prints the contents of the requested file. This module requires the `file_path` variable.
+
+## configEditor()
+This module is the module that handles all of the changes to the config. It requires the `config` variable.
