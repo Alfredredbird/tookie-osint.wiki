@@ -54,3 +54,10 @@ This module prints the contents of the requested file. This module requires the 
 
 ## configEditor()
 This module is the module that handles all of the changes to the config. It requires the `config` variable.
+
+## scriptDownloader()
+This module will download the `CSS` and `JavaScript` files from the requested sites. This module needs a path and a file extension.
+
+## dirDump()
+
+This module clears the files in the `./downloadedSites/` directory.
