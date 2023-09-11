@@ -50,6 +50,7 @@ Everything is very self-explanatory. If you can't figure it out, there is a full
         -ls |        | Prints The Files In ./alfred
        -Cat |        | Reads The Inputed File
    --Config |        | Edits The Config. 
+     --Wiki |        | Prints Wiki Pages
 
 
 
@@ -142,6 +143,9 @@ This option reads the content of the requested file.
 
 ### --Config
 The config editor.
+
+### --Wiki
+This option prints the Wiki Pages. It can be used before you run Alfred.
 
 # More documentation will be available soon. Thanks for your patience.
 
