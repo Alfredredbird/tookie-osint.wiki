@@ -61,3 +61,9 @@ This module will download the `CSS` and `JavaScript` files from the requested si
 ## dirDump()
 
 This module clears the files in the `./downloadedSites/` directory.
+
+## returntoAlfred()
+This module is a simple timer to return the user back to Alfred. This helps clean up the code.
+
+## wiki()
+Print wiki info.
