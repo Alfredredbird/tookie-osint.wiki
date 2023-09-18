@@ -101,7 +101,12 @@ Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
 
 # Reinstalling Alfred
 
-This part will be added later.
+If there is a problem with Alfred, sometimes it's best to uninstall it and reinstall it. Reinstalling is as follows.
+    
+    cd ..
+    sudo rm -rf /alfred
+    
+Kudos! Alfred is gone. You may reinstall Alfred with the above methods. :D 
 
 
 
