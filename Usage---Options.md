@@ -147,6 +147,9 @@ The config editor.
 ### --Wiki
 This option prints the Wiki Pages. It can be used before you run Alfred.
 
+### --Clear
+This clears the terminal and can be ran with `clear` or `Clear` or `--Clear`.
+
 # More documentation will be available soon. Thanks for your patience.
 
 
