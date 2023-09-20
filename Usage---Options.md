@@ -4,53 +4,61 @@ After you start the tool and enter a username, you will be able to reach the Usa
 Everything is very self-explanatory. If you can't figure it out, there is a full description of them below.
 
 
-        -h  | --help |
-        -r  | --read | (Reads Last Search Results) 
-        -p  | --ping | (pings website)
-        -q  | --quit | (Quits)
-        -lp |        | (Gives A List Of Possible Working Proxys)
-            |        | Types:
-            |        |
-            |        |       http   ⥴ /http.txt
-            |        |       socks4 ⥴ /socks4.txt
-            |        |       socks5 ⥴ /socks5.txt
-            |        |
-        -gsl|        | (Generates Random Sites And Tests Them)
-            |        |  Ussage:
-            |        |     [LENGTH]
-            |        |        [AMOUNT]
-            |        |           [TYPE] 
-            |        |              [OPTIONS]
-            |        |
-        -a  |        | (Shows Everything) 
-            |        | Error ID's:
-            |        |   
-            |        |      S ⥴ SSL Error  
-            |        |      H ⥴ HTTP Error  
-            |        |      T ⥴ Connection Timeout   
-            |        |      R ⥴ Retry Error  
-            |        |      P ⥴ Proxy Error  
-            |        |      C ⥴ Connection Error  
-            |        |      I ⥴ Invalid URL  
-            |        |      N ⥴ Header Error 
-            |        |      CE ⥴ Chunk Error  
-            |        |      TR ⥴ To Many Redirects
-            |        |
-            |        +-----------------------------------------
-        -N  | --nsfw | (Points NSFW Sites)    
-        -ec |        | (Prints The Returned Status Code)
-        -s  |        | (Starts The Program)
-        -d  |        | (Allows Redirects "Might Not Be Accurate")
-        -c  |        | (Connects To A Proxy Server)
-            |        | Format [Type] [Ip] [Port] 
-        -f  |        | Runs A Fast Scan    
-        -O  |        | Checks Accounts From A List
-        -S  |        | Downloads A Websites HTML File
-        -u  |        | Prints The Requested Username
-        -ls |        | Prints The Files In ./alfred
-       -Cat |        | Reads The Inputed File
-   --Config |        | Edits The Config. 
-     --Wiki |        | Prints Wiki Pages
+           [COMMAND]  [ALIAS]  [INFO]
+
+                 -h  | --help |
+         ------------+--------+------------------------------------------
+            [GENERAL]:        |
+                 -s  |        | (Starts The Program)
+                 -N  | --nsfw | (Points NSFW Sites)    
+                 -ec |        | (Prints The Returned Status Code)
+                 -a  |        | (Shows Everything) 
+                     |        | Error ID's:
+                     |        |   
+                     |        |   E ⥴ Connection Error, Etc
+                     |        |
+                 -p  | --ping | (pings website)
+               Clear |--Clear | Clears The Terminal
+                 -q  | --quit | (Quits)
+         ------------+--------+------------------------------------------
+              [FILES]:        |
+                 -r  | --read | (Reads Last Search Results) 
+                 -ls |        | Prints The Files In ./alfred
+                -Cat |        | Reads The Inputed File
+            --Config |        | Edits The Config. 
+              --Wiki |        | Prints Wiki Pages 
+                 -gsl|        | (Generates Random Sites And Tests Them)
+                     |        |  Ussage:
+                     |        |     [LENGTH]
+                     |        |        [AMOUNT]
+                     |        |           [TYPE] 
+                     |        |              [OPTIONS]
+         ------------+--------+------------------------------------------
+              [SCANS]:        |
+                 -f  |        | Runs A Fast Scan   
+                 -m  |        | Runs A Scan From The Big Site List
+                 -O  |        | Checks Accounts From A List
+                 -d  |        | (Allows Redirects "Might Not Be Accurate")
+         ------------+--------+------------------------------------------
+            [PROXIES]:        |                                          
+                 -c  |        | (Connects To A Proxy Server)             
+                     |        |      Format [Type] [Ip] [Port]           
+                     |        |                                          
+                 -lp |        | (Gives A List Of Posible Working Proxys) 
+                     |        | Types:                                  
+                     |        |                                          
+                     |        |       http   ⥴ /http.txt                 
+                     |        |       socks4 ⥴ /socks4.txt               
+                     |        |       socks5 ⥴ /socks5.txt               
+                     |        |                                          
+         ------------+--------+------------------------------------------
+              [OTHER]:        |
+                 -FS |        | Runs A Simple Network File Share    
+                 -S  |        | Downloads A Webpage's HTML File
+                 -u  |        | Prints The Requested Username
+         ------------+--------+------------------------------------------        
+       
+         
 
 
 
@@ -148,7 +156,10 @@ The config editor.
 This option prints the Wiki Pages. It can be used before you run Alfred.
 
 ### --Clear
-This clears the terminal and can be ran with `clear` or `Clear` or `--Clear`.
+This clears the terminal and can be run with `clear` or `Clear` or `--Clear`.
+
+### -FS
+This option starts with the simple `local` file-sharing module. This module will ask if you want to host a server or not. If the user chooses to host a server, it will wait for a computer to send it a file. If the user doesn't want to host, a follow-up prompt will ask for the file and `IP` of the host.
 
 # More documentation will be available soon. Thanks for your patience.
 
