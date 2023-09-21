@@ -14,3 +14,5 @@ Choose an option below to easily skip to or navigate to a page yourself.
   👁‍🗨 [Dark Alfred](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
 
   ⚙️ [Modules](https://github.com/Alfredredbird/alfred/wiki/Modules)
+  
+  🔢 [Versions](https://github.com/Alfredredbird/alfred/wiki/Versions)
