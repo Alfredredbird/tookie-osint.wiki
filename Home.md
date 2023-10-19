@@ -16,3 +16,5 @@ Choose an option below to easily skip to or navigate to a page yourself.
   ⚙️ [Modules](https://github.com/Alfredredbird/alfred/wiki/Modules)
   
   🔢 [Versions](https://github.com/Alfredredbird/alfred/wiki/Versions)
+
+  📚 [Use Alfred](https://github.com/Alfredredbird/alfred/wiki/How-To-Start-Use-Alfred-(For-Dummies))
