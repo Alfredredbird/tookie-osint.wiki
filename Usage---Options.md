@@ -161,6 +161,8 @@ This clears the terminal and can be run with `clear` or `Clear` or `--Clear`.
 ### -FS
 This option starts with the simple `local` file-sharing module. This module will ask if you want to host a server or not. If the user chooses to host a server, it will wait for a computer to send it a file. If the user doesn't want to host, a follow-up prompt will ask for the file and `IP` of the host.
 
+### -w (Coming Soon!)
+This option toggles Alfreds built in web scraper.
 # More documentation will be available soon. Thanks for your patience.
 
 
