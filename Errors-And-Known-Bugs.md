@@ -33,6 +33,7 @@ The bigger the `[LENGTH]` the more possible site combinations there are and not 
 This error occurs when Alfred can't find the modules or the `__init__.py` file is missing or corrupt. We recommend reinstalling Alfred.
 More info about that is found [Here](https://github.com/Alfredredbird/alfred/wiki/Instalations#reinstalling-alfred).
 
-
-
+# Arrow Symbol Changes.
+The arrow symbol that marks a new line change after you press run again. We believe this only effects windows.
+<img width="117" alt="image" src="https://github.com/Alfredredbird/alfred/assets/105014217/e4db256d-86ca-44bb-afb4-50aa5b198c17">
 
