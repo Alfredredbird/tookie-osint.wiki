@@ -1,7 +1,7 @@
 # Modules
 In this section of the WiKi, you will find everything you need to know about the modules we use.
 
-Our modules can be found in `/alfred/modules/modules.py`.
+Our modules can be found in `/alfred/modules/`.
 
 ## redirects1()
 This module allows the user to change whether Alfred would let a site redirect it.
