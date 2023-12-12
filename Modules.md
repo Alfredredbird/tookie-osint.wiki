@@ -3,6 +3,15 @@ In this section of the WiKi, you will find everything you need to know about the
 
 Our modules can be found in `/alfred/modules/`.
 
+## Importing 
+
+after you installed alfred with pip, you can import our modules with:
+
+      
+      from alfred_osint.modules.(module file name) import *
+You can find the name of the module files in `/alfred/modules/`
+
+
 ## redirects1()
 This module allows the user to change whether Alfred would let a site redirect it.
 It can take two options `True` and `False`. It's recommended to not use it or set it to `False` because it is inaccurate.
