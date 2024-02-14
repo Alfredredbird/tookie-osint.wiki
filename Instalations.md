@@ -8,7 +8,7 @@ In this section of the WiKi, we will cover different installation options.
 
     git clone https://github.com/alfredredbird/alfred
     cd alfred && sudo pip install -r requirements.txt
-    python3 brib.py
+    python3 alfred
 
    If no [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors) appear, you have successfully installed Alfred. Kudos! :D
 
@@ -20,7 +20,7 @@ In this section of the WiKi, we will cover different installation options.
 ### Installing With Git
     git clone https://github.com/alfredredbird/alfred
     cd alfred && sudo pip install -r requirements.txt
-    python3 brib.py
+    python3 alfred
 
 ### Installing Without Git
    If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
@@ -28,7 +28,7 @@ In this section of the WiKi, we will cover different installation options.
 
     git clone https://github.com/alfredredbird/alfred
     cd alfred && sudo pip install -r requirements.txt
-    python3 brib.py
+    python3 alfred
 
 
 
