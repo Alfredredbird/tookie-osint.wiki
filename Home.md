@@ -11,7 +11,7 @@ Choose an option below to easily skip to or navigate to a page yourself.
 
   📖 [Options](https://github.com/Alfredredbird/alfred/wiki/Usage---Options)
 
-  ⚠️ [Errors And Known Bugs](https://github.com/Alfredredbird/alfred/wiki/Errors)
+  ⚠️ [Errors And Known Bugs](https://github.com/Alfredredbird/alfred/wiki/Errors-And-Known-Bugs)
 
   👁‍🗨 [Dark Alfred](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
 
