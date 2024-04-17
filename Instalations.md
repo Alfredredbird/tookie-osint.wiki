@@ -3,44 +3,44 @@
 In this section of the WiKi, we will cover different installation options.
 
 #  MacOS/Linux
-   The installation of Alfred on MacOS and Linux should be the same on all versions/Distributions.
-   To install Alfred is fairly simple and as follows:
+   The installation of Tookie on MacOS and Linux should be the same on all versions/Distributions.
+   To install Tookie is fairly simple and as follows:
 
-    git clone https://github.com/alfredredbird/alfred
-    cd alfred && sudo pip install -r requirements.txt
-    python3 alfred
+    git clone https://github.com/alfredredbird/tookie-osint
+    cd tookie-osint && sudo pip install -r requirements.txt
+    python3 tookie-osint
 
    If no [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors) appear, you have successfully installed Alfred. Kudos! :D
 
 
 #  Windows
-   To install Alfred on Windows, it's basically the same as it is on MacOS or Linux.
+   To install Tookie on Windows, it's basically the same as it is on MacOS or Linux.
    If you dont have git installed on your machine you can skip to the installing without `Git` section.
 
 ### Installing With Git
-    git clone https://github.com/alfredredbird/alfred
-    cd alfred && sudo pip install -r requirements.txt
-    python3 alfred
+    git clone https://github.com/alfredredbird/tookie-osint
+    cd tookie-osint && sudo pip install -r requirements.txt
+    python3 tookie-osint
 
 ### Installing Without Git
    If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
    Once it is installed you may continue the installation with:
 
-    git clone https://github.com/alfredredbird/alfred
-    cd alfred && sudo pip install -r requirements.txt
-    python3 alfred
+    git clone https://github.com/alfredredbird/tookie-osint
+    cd tookie-osint && sudo pip install -r requirements.txt
+    python3 tookie-osint
 
 
 
 #  Termux/Android
-   To install Alfred on Termux, you will have to clone two separate Github Repos.
+   To install Tookie on Termux, you will have to clone two separate Github Repos.
    The First One you have to clone is found [Here](http://github.com/virtual-designer/termux-sudo-without-root)
    Why do we need it? It's because Termux doesn't have a root we have to sort of mod it to do so.
-   The last repo we need is of course Alfred :D
-   Alfred's Termux installation guide was provided by `u/EliteGreyIT` Kudos to them.
+   The last repo we need is of course Tookie :D
+   Tookie's Termux installation guide was provided by `u/EliteGreyIT` Kudos to them.
    Alternatively, you could install the fork from `u/EliteGreyIT` and run it as well.(Its found [Here](https://github.com/EliteGreyIT67/alfred))
 
-Full instructions for installing Alfred on rootless.
+Full instructions for installing Tookie on rootless.
 
      $ apt update && apt upgrade 
      $ apt install git
@@ -72,17 +72,17 @@ Enter a new password.
 
      $ ln -s storage/downloads Downloads  
 
-Now Install Alfred 
+Now Install Tookie 
 
-     $ git clone https://github.com/alfredredbird/alfred
-     $ cd alfred && sudo pip install -r requirements.txt
+     $ git clone https://github.com/alfredredbird/tookie-osint
+     $ cd tookie-osint && sudo pip install -r requirements.txt
      $ python3 brib.py   
 
-Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
+Kudos! Tookie on rootless Termux with sudo-without-root install complete. :D
 
 # Ish/iPhone
 
-  To install Alfred on a `iOS` or `iPadOS`, you need to install `ISH` from the App Store.
+  To install Tookie on a `iOS` or `iPadOS`, you need to install `ISH` from the App Store.
   Once done, you must install `git` by typing:
 
     apk add git
@@ -94,19 +94,19 @@ Kudos! Alfred on rootless Termux with sudo-without-root install complete. :D
 
   After they are installed, you can finish the installation by typing the following:
 
-    git clone https://github.com/alfredredbird/alfred
-    cd alfred && sudo pip install -r requirements.txt
+    git clone https://github.com/alfredredbird/tookie-osint
+    cd tookie-osint && sudo pip install -r requirements.txt
     python3 brib.py
 
 
-# Reinstalling Alfred
+# Reinstalling Tookie
 
-If there is a problem with Alfred, sometimes it's best to uninstall it and reinstall it. Reinstalling is as follows.
+If there is a problem with Tookie, sometimes it's best to uninstall it and reinstall it. Reinstalling is as follows.
     
     cd ..
-    sudo rm -rf /alfred
+    sudo rm -rf /tookie-osint
     
-Kudos! Alfred is gone. You may reinstall Alfred with the above methods. :D 
+Kudos! Tookie is gone. You may reinstall Alfred with the above methods. :D 
 
 
 
