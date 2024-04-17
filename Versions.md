@@ -1,13 +1,9 @@
 # Version Info
 
-## How To Determine Alfred Version?
-You Can Find It Here:
-
-![Screen Shot 2023-09-21 at 1 47 46 PM](https://github.com/Alfredredbird/alfred/assets/105014217/e446d1e0-a12b-48e7-a4ae-686bdc433f89)
 
 ## Odd Version Numbers?
 
-Alfred has several version numbers. Here's how you read them.
+Tookie has several version numbers. Here's how you read them.
 
 The main version number always follows after the letter `v`. For example, the version `v2.1` is version 2.1.
 
@@ -25,7 +21,7 @@ We recommend installing a main release instead of using a `dev` version.
 Submit an issue or bug request.
 
 ## What's the latest release? 
-You can fund it here: [Releases](https://github.com/Alfredredbird/alfred/releases)
+You can fund it here: [Releases](https://github.com/Alfredredbird/tookie-osint/releases)
 
 
 ## More info coming soon :D
