@@ -13,10 +13,9 @@ Choose an option below to easily skip to or navigate to a page yourself.
 
   ⚠️ [Errors And Known Bugs](https://github.com/Alfredredbird/tookie-osint/wiki/Errors-And-Known-Bugs)
 
-  👁‍🗨 [Dark Alfred](https://github.com/Alfredredbird/tookie-osint/wiki/Dark-Tookie)
+  👁‍🗨 [Dark Tookie](https://github.com/Alfredredbird/tookie-osint/wiki/Dark-Tookie)
 
-  ⚙️ [Modules](https://github.com/Alfredredbird/tookie-osint/wiki/Modules)
   
   🔢 [Versions](https://github.com/Alfredredbird/tookie-osint/wiki/Versions)
 
-  📚 [Use Alfred](https://github.com/Alfredredbird/tookie-osint/wiki/How-To-Start-Use-Tookie-(For-Dummies))
+  📚 [Use Tookie](https://github.com/Alfredredbird/tookie-osint/wiki/How-To-Start-Use-Tookie-(For-Dummies))
