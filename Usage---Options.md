@@ -25,7 +25,7 @@ Everything is very self-explanatory. If you can't figure it out, there is a full
          ------------+--------+------------------------------------------
               [FILES]:        |
                  -r  | --read | (Reads Last Search Results) 
-                 -ls |        | Prints The Files In ./alfred
+                 -ls |        | Prints The Files In ./tookie-osint
                 -Cat |        | Reads The Inputed File
             --Config |        | Edits The Config. 
               --Wiki |        | Prints Wiki Pages 
@@ -86,11 +86,11 @@ Alternatively, you can use `--quit` to exit as well.
 
 
 ### -lp
-This option prints out the contents of the proxies Alfred comes with. 
+This option prints out the contents of the proxies Tookie comes with. 
 
-At the moment Alfred only supplies `http`, `socks4`, and `socks5`.
+At the moment Tookie only supplies `http`, `socks4`, and `socks5`.
 
-The list of proxies can be found in `/alfred/proxys/`
+The list of proxies can be found in `/tookie-osint/proxys/`
 
 ### -gsl
 The `-gsl` option is used to generate lists of possible working websites.
@@ -122,7 +122,7 @@ You can also use `--nsfw` as well.
 This option prints out the returned error codes. It is paired very well with `-a`
 
 ### -s
-Starts Alfred.
+Starts Tookie.
 
 ### -d
 This allows the websites to redirect you before getting the error codes. This type of scan is not `100%` accurate.
@@ -131,7 +131,7 @@ This allows the websites to redirect you before getting the error codes. This ty
 This option allows you to use a proxy. It requires a `[Type]` like `http` or `socks4` then it need a `[Ip]` Finally it needs a `[Port]` 
 
 ### -f 
-This runs a scan based on a smaller site list that is located in `/alfred/fsites.json`. The scan is a lot faster than a normal scan
+This runs a scan based on a smaller site list that is located in `/tookie-osint/fsites.json`. The scan is a lot faster than a normal scan
 
 ### -O
 This option allows you to check for usernames based on a custom site list.
@@ -140,13 +140,13 @@ This option allows you to check for usernames based on a custom site list.
 This option is often confused with the `-s` option. However, they both do separate things. The `-S` option downloads a site's `.html` file from their site.
 
 ### -Tor (beta)
-The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Alfred which allows you to search for sites on the dark web. Read More here: [Dark Alfred Documentation](https://github.com/Alfredredbird/alfred/wiki/Dark-Alfred)
+The `-Tor` option is currently in beta hence the title. By using it, you can access Dark Tookie which allows you to search for sites on the dark web. Read More here: [Dark Tookie Documentation](https://github.com/Alfredredbird/tookie-osint/wiki/Dark-Tookie)
 
 ### -u
 prints the inputted username.
 
 ### -ls
-prints every file in the `./alfred` folder.
+prints every file in the `./tookie-osint` folder.
 
 ### -Cat
 This option reads the content of the requested file.
@@ -155,7 +155,7 @@ This option reads the content of the requested file.
 The config editor.
 
 ### --Wiki
-This option prints the Wiki Pages. It can be used before you run Alfred.
+This option prints the Wiki Pages. It can be used before you run Tookie.
 
 ### --Clear
 This clears the terminal and can be run with `clear` or `Clear` or `--Clear`.
@@ -164,7 +164,7 @@ This clears the terminal and can be run with `clear` or `Clear` or `--Clear`.
 This option starts with the simple `local` file-sharing module. This module will ask if you want to host a server or not. If the user chooses to host a server, it will wait for a computer to send it a file. If the user doesn't want to host, a follow-up prompt will ask for the file and `IP` of the host.
 
 ### -w
-This option toggles Alfreds built in web scraper.
+This option toggles Tookie built in web scraper.
 
 
 ### -ex
