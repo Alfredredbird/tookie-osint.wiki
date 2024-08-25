@@ -51,8 +51,8 @@ For Windows, you can use Task Scheduler to automate the script:
 
     ```batch
     @echo off
-    python C:\path\to\brib.py --username john_doe --site twitter,facebook
-    python C:\path\to\brib.py --username jane_doe --site twitter,facebook
+    python.exe C:\path\to\brib.py --username john_doe --site twitter,facebook
+    python.exe C:\path\to\brib.py --username jane_doe --site twitter,facebook
     ```
 
 2. **Schedule the Task**:
