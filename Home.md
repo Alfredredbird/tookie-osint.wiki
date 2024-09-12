@@ -1,6 +1,6 @@
-Welcome to the Alfred wiki!
+Welcome to the Tookie-OSINT wiki!
 
-Everything You Need To Know About Alfred Will Be Here. :D
+Everything You Need To Know About Tookie-OSINT Will Be Here. :D
 (Note that they are not updated often)
 
 
