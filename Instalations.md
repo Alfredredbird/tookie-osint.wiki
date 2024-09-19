@@ -106,7 +106,7 @@ If there is a problem with Tookie, sometimes it's best to uninstall it and reins
     cd ..
     sudo rm -rf /tookie-osint
     
-Kudos! Tookie is gone. You may reinstall Alfred with the above methods. :D 
+Kudos! Tookie is gone. You may reinstall Tookie with the above methods. :D 
 
 
 
