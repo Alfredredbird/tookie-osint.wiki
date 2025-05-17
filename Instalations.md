@@ -19,16 +19,18 @@ In this section of the WiKi, we will cover different installation options.
 
 ### Installing With Git
     git clone https://github.com/alfredredbird/tookie-osint
-    cd tookie-osint && sudo pip install -r requirements.txt
-    python3 tookie-osint
+    cd tookie-osint 
+    pip install -r requirements.txt
+    python.exe tookie-osint
 
 ### Installing Without Git
    If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
    Once it is installed you may continue the installation with:
 
-    git clone https://github.com/alfredredbird/tookie-osint
-    cd tookie-osint && sudo pip install -r requirements.txt
-    python3 tookie-osint
+    ***download and unzip the source code***
+    cd tookie-osint
+    pip install -r requirements.txt
+    python.exe tookie-osint
 
 
 
