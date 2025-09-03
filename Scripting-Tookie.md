@@ -1,3 +1,5 @@
+# This wiki is old, scripting is a bit bugged at the moment. Its being fixed soon.
+
 ### Using a Bash Script
 You can create a bash script to run Tookie-OSINT with predefined usernames and options. Here's an example:
 
