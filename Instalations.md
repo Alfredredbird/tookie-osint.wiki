@@ -6,11 +6,12 @@ In this section of the WiKi, we will cover different installation options.
    The installation of Tookie on MacOS and Linux should be the same on all versions/Distributions.
    To install Tookie is fairly simple and as follows:
 
-    git clone https://github.com/alfredredbird/tookie-osint
-    cd tookie-osint && sudo pip install -r requirements.txt
-    python3 tookie-osint
+    git clone https://github.com/alfredredbird/tookie-osint.git
+cd tookie-osint
+chmod +x install.sh
+sudo ./install.sh
 
-   If no [Errors](https://github.com/Alfredredbird/alfred/wiki/Errors) appear, you have successfully installed Alfred. Kudos! :D
+   If no errors appear, you have successfully installed Tookie-OSINT. Kudos! :D
 
 
 #  Windows
@@ -18,21 +19,16 @@ In this section of the WiKi, we will cover different installation options.
    If you dont have git installed on your machine you can skip to the installing without `Git` section.
 
 ### Installing With Git
-    git clone https://github.com/alfredredbird/tookie-osint
-    cd tookie-osint 
-    pip install -r requirements.txt
-    python.exe tookie-osint
+    git clone https://github.com/alfredredbird/tookie-osint.git
+cd tookie-osint
+./windows_install.ps1
 
 ### Installing Without Git
    If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
    Once it is installed you may continue the installation with:
 
-    ***download and unzip the source code***
-    cd tookie-osint
-    pip install -r requirements.txt
-    python.exe tookie-osint
-
-
+    ***download and unzip the source code, then do the steps above***
+   
 
 #  Termux/Android
    To install Tookie on Termux, you will have to clone two separate Github Repos.
