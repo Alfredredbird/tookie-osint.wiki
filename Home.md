@@ -13,4 +13,5 @@ Choose an option below to easily skip to or navigate to a page yourself.
 
   🔧 [Scripting With Tookie](https://github.com/Alfredredbird/tookie-osint/wiki/Scripting-Tookie)
   
+# 🌎 Other Languages
   
