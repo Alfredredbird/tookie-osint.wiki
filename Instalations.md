@@ -12,11 +12,14 @@ chmod +x install.sh
 sudo ./install.sh
 
    If no errors appear, you have successfully installed Tookie-OSINT. Kudos! :D
-
+#  Debian Based (Kali, Parrot, Ubuntu, etc)
+   Download latest .deb file from https://github.com/Alfredredbird/tookie-osint/releases
+   run `sudo dpkg -i (filename).deb`
+   Install is complete.
 
 #  Windows
    To install Tookie on Windows, it's basically the same as it is on MacOS or Linux.
-   If you dont have git installed on your machine you can skip to the installing without `Git` section.
+   If you don't have git installed on your machine you can skip to the installing without `Git` section.
 
 ### Installing With Git
     git clone https://github.com/alfredredbird/tookie-osint.git
@@ -24,13 +27,13 @@ cd tookie-osint
 ./windows_install.ps1
 
 ### Installing Without Git
-   If you dont have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
+   If you don't have `Git` installed on your machine, you need to download the proper installer from [Here](http://gitforwindows.org)
    Once it is installed you may continue the installation with:
 
     ***download and unzip the source code, then do the steps above***
    
 
-#  Termux/Android
+#  Termux/Android (Currently Broken)
    To install Tookie on Termux, you will have to clone two separate Github Repos.
    The First One you have to clone is found [Here](http://github.com/virtual-designer/termux-sudo-without-root)
    Why do we need it? It's because Termux doesn't have a root we have to sort of mod it to do so.
@@ -103,6 +106,10 @@ If there is a problem with Tookie, sometimes it's best to uninstall it and reins
     
     cd ..
     sudo rm -rf /tookie-osint
+
+    or 
+    sudo apt remove tookie-osint 
+    if installed via `dpkg`
     
 Kudos! Tookie is gone. You may reinstall Tookie with the above methods. :D 
 
